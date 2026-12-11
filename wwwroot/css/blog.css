@@ -419,3 +419,11 @@
     border-color: #ffffff;
     transform: translateY(-2px);
 }
+
+.blog-grid {
+    align-items: start;
+}
+
+.blog-card {
+    min-height: auto;
+}
