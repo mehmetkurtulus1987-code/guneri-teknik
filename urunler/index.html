@@ -6,7 +6,7 @@
     <title>Güneri Teknik - Menemen Kombi ve Yedek Parça</title>
     <meta name="description" content="Hexel, Dizayn, Sanica, Maktek ve Ariston kombi modelleri, orijinal yedek parçalar ve iklimlendirme ürünlerimizi inceleyin. Uygun fiyat ve yetkili servis güvencesi.">
     <link rel="canonical" href="https://guneriteknik.com/urunler/">
-    <link rel="icon" type="image/webp" href="https://guneriteknik.com/img/logo/guneri-teknik.webp" class="g-icon" alt="Google">
+    <link rel="icon" type="image/webp" href="https://guneriteknik.com/img/logo/guneri-teknik.webp">
     <link rel="stylesheet" href="../wwwroot/css/style.css">
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
@@ -19,6 +19,28 @@
     <meta property="og:title" content="Ürün Kataloğu | Güneri Teknik">
     <meta property="og:description" content="Kombi, Katı Yakıtlı Kazan ve Orijinal Yedek Parça Ürünlerimiz.">
     <meta property="og:image" content="https://guneriteknik.com/img/logo/guneri-teknik.webp">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Güneri Teknik Ürün Kataloğu",
+      "url": "https://guneriteknik.com/urunler/",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Rcon 205 S Serisi Oda Termostatı"},
+        {"@type": "ListItem", "position": 2, "name": "Lexcia 205 Akıllı Termostat"},
+        {"@type": "ListItem", "position": 3, "name": "Maktek Epsilon Eco Yoğuşmalı Kombi"},
+        {"@type": "ListItem", "position": 4, "name": "Maktek Omega LCD Elektrikli Kombi"},
+        {"@type": "ListItem", "position": 5, "name": "Maktek Stokerli Katı Yakıtlı Kazan"},
+        {"@type": "ListItem", "position": 6, "name": "Sanica Yoğuşmalı Kombi"},
+        {"@type": "ListItem", "position": 7, "name": "Ariston Genus One Kombi"},
+        {"@type": "ListItem", "position": 8, "name": "Ariston Clas One Yoğuşmalı Kombi"},
+        {"@type": "ListItem", "position": 9, "name": "Ariston Cares S Yoğuşmalı Kombi"},
+        {"@type": "ListItem", "position": 10, "name": "Hexel Lina Premix Yoğuşmalı Kombi"},
+        {"@type": "ListItem", "position": 11, "name": "Hexel Mina Yoğuşmalı Kombi"},
+        {"@type": "ListItem", "position": 12, "name": "Dizayn Doru Yoğuşmalı Kombi"}
+      ]
+    }
+    </script>
 </head>
 <body class="page-product">
     <div class="top-bar">
@@ -54,6 +76,24 @@
         </nav>
     </header>
     <main class="page-product">
+        <section class="inner-hero">
+            <div class="container">
+                <h1>Ürünlerimiz &amp; Kombi Modelleri</h1>
+                <p>Yetkili servisi olduğumuz markaların kombi, katı yakıtlı kazan, panel radyatör ve oda termostatı çözümleri.</p>
+            </div>
+        </section>
+        <nav class="product-filter-bar" aria-label="Marka Filtresi">
+            <div class="container filter-pills">
+                <button type="button" class="filter-pill active" data-filter="all">Tümü (14)</button>
+                <button type="button" class="filter-pill" data-filter="oda-termostati">Oda Termostatı</button>
+                <button type="button" class="filter-pill" data-filter="maktek">Maktek</button>
+                <button type="button" class="filter-pill" data-filter="sanica">Sanica</button>
+                <button type="button" class="filter-pill" data-filter="ariston">Ariston</button>
+                <button type="button" class="filter-pill" data-filter="hexel">Hexel</button>
+                <button type="button" class="filter-pill" data-filter="dizayn">Dizayn</button>
+                <a href="/yedekparca/" class="filter-pill filter-pill-link"><i class="fas fa-cogs"></i> Yedek Parçalar</a>
+            </div>
+        </nav>
         <section id="oda-termostati" class="product-group">
             <div class="container">
                 <h2 class="section-title">Enerji Tasarrufu & Akıllı Kontrol</h2>
@@ -65,6 +105,7 @@
                             <img src="../img/marka/rcon205.webp" alt="Rcon Oda Termostatı" width="300" height="250" loading="lazy" decoding="async">
                         </div>
                         <div class="product-info">
+                            <span class="product-badge">Oda Termostatı</span>
                             <h3>Rcon 205 S Serisi</h3>
                             <ul class="product-specs">
                                 <li>✅ RF 433 mhz Kablosuz bağlantı imkanı</li>
@@ -90,6 +131,7 @@
                             <img src="../img/marka/Lexcia205.webp" alt="Lexcia Oda Termostatı" width="300" height="250" loading="lazy" decoding="async">
                         </div>
                         <div class="product-info">
+                            <span class="product-badge">Oda Termostatı</span>
                             <h3>Lexcia 205 Akıllı Termostat</h3>
                             <ul class="product-specs">
                                 <li>✅ Sistem Aktif Hareketli Alev İkon</li>
@@ -113,13 +155,17 @@
         </section>
         <section id="maktek" class="product-group">
             <div class="container">
-                <h2 class="section-title">Maktek Ürün Kataloğu</h2>
+                <div class="section-header-row">
+                    <h2 class="section-title">Maktek Ürün Kataloğu</h2>
+                    <a href="/hata-kodlari/maktek/" class="brand-error-link"><i class="fas fa-exclamation-triangle"></i> Maktek Hata Kodları</a>
+                </div>
                 <div class="product-grid">
                     <div class="product-card">
                         <div class="product-image">
                             <img src="../img/marka/Epsilon_Eco.webp" alt="Epsilon Eco Yoğuşmalı Kombi" width="300" height="250" loading="lazy" decoding="async">
                         </div>
                         <div class="product-info">
+                            <span class="product-badge">Maktek · Yoğuşmalı Kombi</span>
                             <h3>Epsilon Eco Yoğuşmalı Kombi</h3>
                             <ul class="product-specs">
                                 <li>✅ Yüksek Verimli Yoğuşma Teknolojisi</li>
@@ -128,8 +174,8 @@
                                 <li>✅ A sınıfı ısıtma ve sıcak su verimliliği</li>
                                 <li>✅ 24 kw – 30 kw kapasite seçenekleri</li>
                                 <li class="tech-link-item">
-                                    <hr> <a href="https://tinyurl.com/EpsilonEco" target="_blank" rel="noopener" class="tech-btn">
-                                        ℹ️ Teknik detayları üretici sitesinden inceleyebilirsiniz.
+                                    <hr> <a href="/pdf/maktek-epsilon-eco-kullanim-kilavuzu.pdf" target="_blank" rel="noopener noreferrer" class="tech-btn">
+                                        <i class="far fa-file-pdf"></i> Kullanım Kılavuzu &amp; Teknik Detay (PDF)
                                     </a>
                                     <a href="#" class="price-btn" data-product="Epsilon Eco Yoğuşmalı Kombi">
                                         <i class="fab fa-whatsapp"></i> Fiyat Al</a>
@@ -142,14 +188,15 @@
                             <img src="../img/marka/omegalcd1.webp" alt="Omega LCD Elektrikli Kombi" width="300" height="250" loading="lazy" decoding="async">
                         </div>
                         <div class="product-info">
+                            <span class="product-badge">Maktek · Elektrikli Kombi</span>
                             <h3>Omega LCD Elektrikli Kombi</h3>
                             <ul class="product-specs">
                                 <li>✅ Sıfır emisyon, sıfır atık gaz</li>
                                 <li>✅ 6 Kw- 100 Kw arası kapasite</li>
                                 <li>✅ Dahili haftalık program özelliği</li>
                                 <li class="tech-link-item">
-                                    <hr> <a href="https://tinyurl.com/OmegaLCD" target="_blank" rel="noopener" class="tech-btn">
-                                        ℹ️ Teknik detayları üretici sitesinden inceleyebilirsiniz.
+                                    <hr> <a href="/pdf/maktek-omega-elektrikli-kullanim-kilavuzu.pdf" target="_blank" rel="noopener noreferrer" class="tech-btn">
+                                        <i class="far fa-file-pdf"></i> Kullanım Kılavuzu &amp; Teknik Detay (PDF)
                                     </a>
                                          <a href="#" class="price-btn" data-product="Omega LCD Elektrikli Kombi">
                                              <i class="fab fa-whatsapp"></i> Fiyat Al</a>
@@ -162,6 +209,7 @@
                             <img src="../img/marka/Maktek-60kcal-stokerli.webp" alt="Maktek Stokerli Kazan" width="300" height="250" loading="lazy" decoding="async">
                         </div>
                         <div class="product-info">
+                            <span class="product-badge">Maktek · Katı Yakıtlı Kazan</span>
                             <h3>Maktek Stokerli Katı Yakıtlı Kazan</h3>
                             <ul class="product-specs">
                                 <li>✅ 25.000-250.000kcal/H Arası kapasite</li>
@@ -172,8 +220,8 @@
                                 <li>✅ Otomatik yükleme özelliği ile küllerin kül çekmesine dökülmesi sağlanır.</li>
                                 <li>✅ Üç geçişli yanma haznesi tasarımı ile yakıttan elde edilen ısıyı en yüksek seviyede kullanır,kazan verimi artar.</li>
                                 <li class="tech-link-item">
-                                    <hr> <a href="https://maktek.com.tr/wp-content/uploads/klavuzlar/otomatik-komurlu-kat-kaloriferi.pdf" target="_blank" rel="noopener" class="tech-btn">
-                                        ℹ️ Teknik detayları üretici sitesinden inceleyebilirsiniz.
+                                    <hr> <a href="/pdf/otomatik-komurlu-kat-kaloriferi.pdf" target="_blank" rel="noopener noreferrer" class="tech-btn">
+                                        <i class="far fa-file-pdf"></i> Kullanım Kılavuzu &amp; Teknik Detay (PDF)
                                     </a>
                                          <a href="#" class="price-btn" data-product="Maktek Stokerli Katı Yakıtlı Kazan">
                                              <i class="fab fa-whatsapp"></i> Fiyat Al</a>
@@ -186,6 +234,7 @@
                             <img src="../img/marka/panel-radyator-genel.webp" alt="Maktek Panel Radyatör" width="300" height="250" loading="lazy" decoding="async">
                         </div>
                         <div class="product-info">
+                            <span class="product-badge">Maktek · Panel Radyatör</span>
                             <h3>Panel Radyatörler</h3>
                             <ul class="product-specs">
                                 <li>✅ Korozyona Dayanıklı Kaplama</li>
@@ -206,20 +255,24 @@
         </section>
         <section id="sanica" class="product-group">
             <div class="container">
-                <h2 class="section-title">Sanica Ürün Kataloğu</h2>
+                <div class="section-header-row">
+                    <h2 class="section-title">Sanica Ürün Kataloğu</h2>
+                    <a href="/hata-kodlari/sanica/" class="brand-error-link"><i class="fas fa-exclamation-triangle"></i> Sanica Hata Kodları</a>
+                </div>
                 <div class="product-grid">
                     <div class="product-card">
                         <div class="product-image">
                             <img src="../img/marka/sanica-kombi.webp" alt="Sanica Yoğuşmalı Kombi" width="300" height="250" loading="lazy" decoding="async">
                         </div>
                         <div class="product-info">
+                            <span class="product-badge">Sanica · Yoğuşmalı Kombi</span>
                             <h3>Sanica Yoğuşmalı Kombi</h3>
                             <ul class="product-specs">
                                 <li>✅ 2+5 Yıl Garanti</li>
                                 <li>✅ Paslanmaz Çelik Eşanjör</li>
                                 <li class="tech-link-item">
-                                    <hr> <a href="https://tinyurl.com/sanica-kombi" target="_blank" rel="noopener" class="tech-btn">
-                                        ℹ️ Teknik detayları üretici sitesinden inceleyebilirsiniz.
+                                    <hr> <a href="/pdf/sanica-kullanim-kilavuzu.pdf" target="_blank" rel="noopener noreferrer" class="tech-btn">
+                                        <i class="far fa-file-pdf"></i> Kullanım Kılavuzu &amp; Teknik Detay (PDF)
                                     </a>
                                          <a href="#" class="price-btn" data-product="Sanica Yoğuşmalı Kombi">
                                              <i class="fab fa-whatsapp"></i> Fiyat Al</a>
@@ -232,6 +285,7 @@
                             <img src="../img/marka/kral-kombi.webp" alt="Kral Yoğuşmalı Kombi" width="300" height="250" loading="lazy" decoding="async">
                         </div>
                         <div class="product-info">
+                            <span class="product-badge">Sanica · Yoğuşmalı Kombi</span>
                             <h3>Kral Yoğuşmalı Kombi</h3>
                             <ul class="product-specs">
                                 <li>✅ Yüksek Isıtma Verimi (A Sınıfı)</li>
@@ -250,13 +304,17 @@
         </section>
         <section id="ariston" class="product-group">
             <div class="container">
-                <h2 class="section-title">Ariston Ürün Kataloğu</h2>
+                <div class="section-header-row">
+                    <h2 class="section-title">Ariston Ürün Kataloğu</h2>
+                    <a href="/hata-kodlari/ariston/" class="brand-error-link"><i class="fas fa-exclamation-triangle"></i> Ariston Hata Kodları</a>
+                </div>
                 <div class="product-grid">
                     <div class="product-card">
                         <div class="product-image">
                             <img src="../img/marka/genus-one.webp" alt="Ariston Genus One Kombi" width="300" height="250" loading="lazy" decoding="async">
                         </div>
                         <div class="product-info">
+                            <span class="product-badge">Ariston · Premix Yoğuşmalı</span>
                             <h3>Genus One Kombi</h3>
                             <ul class="product-specs">
                                 <li>✅ Özel ısı eşanjörü XtraTech™ dayanıklılığı en üst düzeye çıkarır</li>
@@ -265,8 +323,8 @@
                                 <li>✅ Ariston Net ile akıllı bağlantı seçeneği</li>
                                 <li>✅ Geniş LCD ekran ve dokunmatik düğmeler</li>
                                 <li class="tech-link-item">
-                                    <hr> <a href="https://tinyurl.com/genus-one" target="_blank" rel="noopener" class="tech-btn">
-                                        ℹ️ Teknik detayları üretici sitesinden inceleyebilirsiniz.
+                                    <hr> <a href="/pdf/ariston-genus-one-kullanim-kilavuzu.pdf" target="_blank" rel="noopener noreferrer" class="tech-btn">
+                                        <i class="far fa-file-pdf"></i> Kullanım Kılavuzu &amp; Teknik Detay (PDF)
                                     </a>
                                          <a href="#" class="price-btn" data-product="Genus One Kombi">
                                              <i class="fab fa-whatsapp"></i> Fiyat Al</a>
@@ -279,6 +337,7 @@
                             <img src="../img/marka/clas-one.webp" alt="Ariston Clas One Yoğuşmalı Kombi" width="300" height="250" loading="lazy" decoding="async">
                         </div>
                         <div class="product-info">
+                            <span class="product-badge">Ariston · Wi-Fi Yoğuşmalı</span>
                             <h3>Clas One Yoğuşmalı Kombi</h3>
                             <ul class="product-specs">
                                 <li>✅ Temperli cam ön panel (Premium Tasarım)</li>
@@ -289,8 +348,8 @@
                                 <li>✅ A+ enerji sınıfı (Cube S Net ile)</li>
                                 <li class="tech-link-item">
                                     <hr>
-                                    <a href="https://tinyurl.com/clas-one-combi" target="_blank" rel="noopener" class="tech-btn">
-                                        ℹ️ Teknik detayları üretici sitesinden inceleyebilirsiniz.
+                                    <a href="/pdf/ariston-clas-one-kullanim-kilavuzu.pdf" target="_blank" rel="noopener noreferrer" class="tech-btn">
+                                        <i class="far fa-file-pdf"></i> Kullanım Kılavuzu &amp; Teknik Detay (PDF)
                                     </a>
                                     <a href="#" class="price-btn" data-product="Clas One Yoğuşmalı Kombi">
                                         <i class="fab fa-whatsapp"></i> Fiyat Al</a>
@@ -303,6 +362,7 @@
                             <img src="../img/marka/cares_s.webp" alt="Ariston Cares S Yoğuşmalı" width="300" height="250" loading="lazy" decoding="async">
                         </div>
                         <div class="product-info">
+                            <span class="product-badge">Ariston · Yoğuşmalı Kombi</span>
                             <h3>Cares S Yoğuşmalı Kombi</h3>
                             <ul class="product-specs">
                                 <li>✅ Yeni paslanmaz çelik eşanjör</li>
@@ -327,13 +387,17 @@
         </section>
         <section id="hexel" class="product-group">
             <div class="container">
-                <h2 class="section-title">Hexel Ürün Kataloğu</h2>
+                <div class="section-header-row">
+                    <h2 class="section-title">Hexel Ürün Kataloğu</h2>
+                    <a href="/hata-kodlari/hexel/" class="brand-error-link"><i class="fas fa-exclamation-triangle"></i> Hexel Hata Kodları</a>
+                </div>
                 <div class="product-grid">
                     <div class="product-card">
                         <div class="product-image">
                             <img src="../img/marka/hexel-lina.webp" alt="Hexel Lina Premix Kombi" width="300" height="250" loading="lazy" decoding="async">
                         </div>
                         <div class="product-info">
+                            <span class="product-badge">Hexel · Premix Yoğuşmalı</span>
                             <h3>Lina Premix Yoğuşmalı Kombi</h3>
                             <ul class="product-specs">
                                 <li>✅ Paslanmaz çelik eşanjör</li>
@@ -344,8 +408,8 @@
                                 <li>✅ Yoğuşma teknolojisi ile yüksek verim</li>
                                 <li class="tech-link-item">
                                     <hr>
-                                    <a href="https://tinyurl.com/lina-kombi" target="_blank" rel="noopener" class="tech-btn">
-                                        ℹ️ Teknik detayları üretici sitesinden inceleyebilirsiniz.
+                                    <a href="/pdf/hexel-lina-kullanim-kilavuzu.pdf" target="_blank" rel="noopener noreferrer" class="tech-btn">
+                                        <i class="far fa-file-pdf"></i> Kullanım Kılavuzu &amp; Teknik Detay (PDF)
                                     </a>
                                     <a href="#" class="price-btn" data-product="Lina Premix Yoğuşmalı Kombi">
                                         <i class="fab fa-whatsapp"></i> Fiyat Al</a>
@@ -358,6 +422,7 @@
                             <img src="../img/marka/hexel-mina.webp" alt="Hexel Mina Yoğuşmalı Kombi" width="300" height="250" loading="lazy" decoding="async">
                         </div>
                         <div class="product-info">
+                            <span class="product-badge">Hexel · Yoğuşmalı Kombi</span>
                             <h3>Mina Yoğuşmalı Kombi</h3>
                             <ul class="product-specs">
                                 <li>✅ Paslanmaz çelik eşanjör</li>
@@ -368,8 +433,8 @@
                                 <li>✅ Yoğuşma teknolojisi ile yüksek verim</li>
                                 <li class="tech-link-item">
                                     <hr>
-                                    <a href="https://tinyurl.com/mina-kombi" target="_blank" rel="noopener" class="tech-btn">
-                                        ℹ️ Teknik detayları üretici sitesinden inceleyebilirsiniz.
+                                    <a href="/pdf/hexel-mina-kullanim-kilavuzu.pdf" target="_blank" rel="noopener noreferrer" class="tech-btn">
+                                        <i class="far fa-file-pdf"></i> Kullanım Kılavuzu &amp; Teknik Detay (PDF)
                                     </a>
                                     <a href="#" class="price-btn" data-product="Mina Yoğuşmalı Kombi">
                                         <i class="fab fa-whatsapp"></i> Fiyat Al</a>
@@ -382,13 +447,17 @@
         </section>
         <section id="dizayn" class="product-group">
             <div class="container">
-                <h2 class="section-title">Dizayn Ürün Kataloğu</h2>
+                <div class="section-header-row">
+                    <h2 class="section-title">Dizayn Ürün Kataloğu</h2>
+                    <a href="/hata-kodlari/dizayn/" class="brand-error-link"><i class="fas fa-exclamation-triangle"></i> Dizayn Hata Kodları</a>
+                </div>
                 <div class="product-grid">
                     <div class="product-card">
                         <div class="product-image">
                             <img src="../img/marka/dizayn_doru.webp" alt="Dizayn Doru Yoğuşmalı Kombi" width="300" height="250" loading="lazy" decoding="async">
                         </div>
                         <div class="product-info">
+                            <span class="product-badge">Dizayn · Yoğuşmalı Kombi</span>
                             <h3>Doru Yoğuşmalı Kombi</h3>
                             <ul class="product-specs">
                                 <li>✅ Özel Tasarım Eşanjör</li>
@@ -396,8 +465,8 @@
                                 <li>✅ Donma Emniyeti</li>
                                 <li class="tech-link-item">
                                     <hr>
-                                    <a href="https://tinyurl.com/dizayn-doru" target="_blank" rel="noopener" class="tech-btn">
-                                        ℹ️ Teknik detayları üretici sitesinden inceleyebilirsiniz.
+                                    <a href="/pdf/dizayn-doru-kullanim-kilavuzu.pdf" target="_blank" rel="noopener noreferrer" class="tech-btn">
+                                        <i class="far fa-file-pdf"></i> Kullanım Kılavuzu &amp; Teknik Detay (PDF)
                                     </a>
                                     <a href="#" class="price-btn" data-product="Doru Yoğuşmalı Kombi">
                                         <i class="fab fa-whatsapp"></i> Fiyat Al</a>
@@ -406,6 +475,15 @@
                         </div>
                     </div>
                 </div>
+            </div>
+        </section>
+        <section class="spare-parts-banner">
+            <div class="container spare-parts-inner">
+                <div>
+                    <h2>Orijinal Kombi Yedek Parçası mı Arıyorsunuz?</h2>
+                    <p>Sanica, Maktek, Ariston, Hexel ve Dizayn kombiler için garantili orijinal yedek parça stoklarımızı inceleyin.</p>
+                </div>
+                <a href="/yedekparca/" class="btn btn-call"><i class="fas fa-cogs"></i> Yedek Parça Kataloğu</a>
             </div>
         </section>
     </main>
@@ -479,6 +557,6 @@
             </div>
         </div>
     </footer>
-    <script src="../wwwroot/js/site.js"></script>
+    <script src="../wwwroot/js/site.js" defer></script>
 </body>
 </html>

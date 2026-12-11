@@ -1,12 +1,6 @@
 /* ============================================================
    GÜNERİ TEKNİK - TÜMÜ BİR ARADA (2026)
    ============================================================ */
-// --- 1. GÜVENLİK AYARLARI (Kopyalama Engelleme) ---
-document.addEventListener('contextmenu', event => event.preventDefault());
-document.onkeydown = function (e) {
-    if (e.ctrlKey && [67, 86, 85, 83].includes(e.keyCode)) return false;
-    if (e.keyCode === 123) return false;
-};
 // --- 2. DİNAMİK ALANLARI GÖSTER/GİZLE ---
 function toggleFields() {
     const serviceSelect = document.getElementById('serviceSelect');
@@ -173,7 +167,7 @@ async function yedekParcalariYukle() {
                 <div class="product-card" data-name="${isim.toLowerCase()}" data-brand="${marka.toLowerCase()}">
                     <div class="product-image-container">
                         <button type="button" class="img-zoom-btn" onclick="openLightbox('${resimYolu}')" aria-label="${isim} resmini büyüt">
-                <img src="${resimYolu}" alt="${isim}" class="product-img" onerror="this.src='../img/placeholder.jpg'">
+                <img src="${resimYolu}" alt="${isim}" class="product-img" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='../img/logo/guneri-teknik.webp'">
                          </button>
                     </div>
                     <div class="product-info">
@@ -194,7 +188,13 @@ async function yedekParcalariYukle() {
                 </div>`;
             }
         });
-    } catch (e) { console.error(e); }
+    } catch (e) {
+        console.error(e);
+        const container = document.querySelector('.parts-container');
+        if (container) {
+            container.innerHTML = '<div class="no-results-message" style="display:block;"><i class="fas fa-info-circle"></i><p>Yedek parça listesi şu anda yüklenemedi.</p><span>Sayfayı doğrudan dosya olarak (file://) açtıysanız tarayıcı Google Sheets bağlantısını engeller; canlı sitede veya yerel sunucuda otomatik yüklenir.</span></div>';
+        }
+    }
 }
 
 // --- ARAMA FONKSİYONU (X Butonu Düzeltildi) ---
@@ -378,16 +378,66 @@ function handleEsc(e) {
 const kvkkModal = document.getElementById('kvkkModal');
 
 function openKvkk() {
-    kvkkModal.showModal(); // Dialog penceresini açar
+    if (kvkkModal) kvkkModal.showModal();
 }
 
 function closeKvkk() {
-    kvkkModal.close(); // Dialog penceresini kapatır
+    if (kvkkModal) kvkkModal.close();
 }
 
-// Modal dışına tıklandığında kapanmasını istersen şu eklemeyi yapabilirsin:
-kvkkModal.addEventListener('click', (e) => {
-    if (e.target === kvkkModal) {
-        kvkkModal.close();
+if (kvkkModal) {
+    kvkkModal.addEventListener('click', (e) => {
+        if (e.target === kvkkModal) {
+            kvkkModal.close();
+        }
+    });
+}
+
+// --- 5. MOBİL SABİT HIZLI İLETİŞİM ÇUBUĞU ---
+document.addEventListener('DOMContentLoaded', () => {
+    if (!document.querySelector('.mobile-sticky-cta')) {
+        const bar = document.createElement('div');
+        bar.className = 'mobile-sticky-cta';
+        bar.setAttribute('aria-label', 'Hızlı İletişim');
+        bar.innerHTML = `
+            <a href="tel:+905376183344" class="cta-call"><i class="fas fa-phone-alt"></i> Hemen Ara</a>
+            <a href="https://wa.me/905376183344" target="_blank" rel="noopener noreferrer" class="cta-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        `;
+        document.body.appendChild(bar);
+    }
+
+    // --- 6. ÜRÜNLER SAYFASI MARKA FİLTRELEME ---
+    const filterPills = document.querySelectorAll('.product-filter-bar .filter-pill[data-filter]');
+    const productGroups = document.querySelectorAll('.page-product .product-group');
+    if (filterPills.length > 0 && productGroups.length > 0) {
+        filterPills.forEach(pill => {
+            pill.addEventListener('click', () => {
+                const target = pill.getAttribute('data-filter');
+                filterPills.forEach(p => p.classList.remove('active'));
+                pill.classList.add('active');
+
+                productGroups.forEach(group => {
+                    group.style.display = (target === 'all' || group.id === target) ? '' : 'none';
+                });
+            });
+        });
+    }
+
+    // --- 7. BLOG SAYFASI KATEGORİ FİLTRELEME ---
+    const blogPills = document.querySelectorAll('.blog-filter-bar .filter-pill[data-blog-filter]');
+    const blogCards = document.querySelectorAll('.page-blog .blog-card');
+    if (blogPills.length > 0 && blogCards.length > 0) {
+        blogPills.forEach(pill => {
+            pill.addEventListener('click', () => {
+                const target = pill.getAttribute('data-blog-filter');
+                blogPills.forEach(p => p.classList.remove('active'));
+                pill.classList.add('active');
+
+                blogCards.forEach(card => {
+                    const cat = card.getAttribute('data-category');
+                    card.style.display = (target === 'all' || cat === target) ? '' : 'none';
+                });
+            });
+        });
     }
 });

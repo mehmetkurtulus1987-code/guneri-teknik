@@ -5,10 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kombi Bakım Rehberi & Teknik İpuçları | Güneri Teknik</title>
     <meta name="description" content="Kombi tasarrufu, arıza kodları ve bakım rehberleri. Menemen Güneri Teknik'ten uzman tavsiyelerini keşfedin.">
-    <link rel="icon" type="image/png" href="../img/logo/guneri-teknik.webp" class="g-icon" alt="Google">
-    <link rel="canonical" href="https://guneriteknik.com/blog">
-    <meta property="og:url" content="https://guneriteknik.com/blog">
-    <meta property="og:title" content="Kombi ve Katı Yakıtlı Kazan Teknik Rehberi">
+    <link rel="icon" type="image/webp" href="../img/logo/guneri-teknik.webp">
+    <link rel="canonical" href="https://guneriteknik.com/blog/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://guneriteknik.com/blog/">
+    <meta property="og:title" content="Kombi Bakım Rehberi &amp; Teknik İpuçları | Güneri Teknik">
+    <meta property="og:description" content="Kombi su basıncı, petek ısınma sorunları ve doğalgaz tasarrufu hakkında uzman rehberleri.">
     <meta property="og:image" content="https://guneriteknik.com/img/logo/guneri-teknik.webp">
     <link rel="stylesheet" href="../wwwroot/css/style.css">
     <link rel="stylesheet" href="../wwwroot/css/blog.css">
@@ -18,6 +20,54 @@
     <noscript>
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     </noscript>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kombi su basıncı neden düşer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Basınç 1.0 barın altındaysa doldurma musluğu ile 1.5 bara getirilmelidir. Sürekli düşüyorsa tesisat kaçağı veya genleşme tankı havasının bitmesi söz konusu olabilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peteklerin altı neden ısınmaz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Peteklerde hava birikmesi, vana/reglaj dengesizliği, dönüş filtresi tıkanıklığı veya tesisat içi çamurlaşma peteklerin altının soğuk kalmasına neden olur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Doğalgaz faturasını düşürmenin yolları nelerdir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oda termostatı kullanmak, 2 yılda bir petek temizliği yaptırmak, kombiyi gece tamamen kapatmak yerine dereceyi düşürmek ve yıllık bakım yaptırmak faturayı düşürür."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kışa girerken kombi bakımı neden yaptırılmalıdır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yıllık kombi bakımı eşanjör, fan, brülör ve genleşme tankı kontrollerini kapsar; ani kış arızalarını önler ve %15'e varan yakıt tasarrufu sağlar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kombi sıcak su veriyor ama petekler neden ısınmıyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Üç yollu vana motoru arızası, kalorifer dönüş filtresi tıkanıklığı, kış moduna alınmamış olması veya pompa zayıflığı bu soruna yol açabilir."
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 <body class="page-blog">
     <div class="top-bar">
@@ -53,20 +103,30 @@
         </nav>
     </header>
     <main class="main-blog">
+        <section class="inner-hero">
+            <div class="container">
+                <h1>Bilgi Rehberi &amp; Blog</h1>
+                <p>Kombi kullanımı, petek temizliği ve arıza çözümleri hakkında uzmanından pratik tavsiyeler.</p>
+            </div>
+        </section>
         <section class="blog-section">
             <div class="container">
-                <h1 class="page-title">Bilgi Rehberi & Blog</h1>
-                <p class="page-subtitle">Kombi kullanımı ve arıza çözümleri hakkında uzmanından tavsiyeler.</p>
+                <div class="blog-filter-bar" role="group" aria-label="Kategori Filtresi">
+                    <button type="button" class="filter-pill active" data-blog-filter="all">Tümü (7)</button>
+                    <button type="button" class="filter-pill" data-blog-filter="bakim">Bakım</button>
+                    <button type="button" class="filter-pill" data-blog-filter="rehber">Rehber</button>
+                    <button type="button" class="filter-pill" data-blog-filter="tasarruf">Tasarruf</button>
+                </div>
                 <div class="blog-grid">
-                    <article class="blog-card">
+                    <article class="blog-card" data-category="bakim">
                         <div class="blog-img">
-                            <img src="../img/basinc.png" alt="Kombi Su Basıncı">
+                            <img src="../img/basinc.png" alt="Kombi Su Basıncı" loading="lazy" decoding="async">
                         </div>
                         <div class="blog-content">
                             <span class="category">Bakım</span>
                             <h3>Kombi Su Basıncı Neden Düşer?</h3>
                             <p>Kombinizin su basıncı sürekli düşüyorsa bu adımları takip ederek sorunu tespit edebilirsiniz...</p>                           
-                                <div id="details-1" class="blog-details" style="display: none;">
+                                <div id="details-1" class="blog-details">
                                     <hr>
                                     <h4>Servis Çağırmadan Önce Yapılacaklar:</h4>
                                     <ul>
@@ -74,24 +134,24 @@
                                         <li><strong>Kaçak Kontrolü:</strong> Radyatör vanalarını ve boru ek yerlerini ıslaklık var mı diye kontrol edin.</li>
                                         <li><strong>Genleşme Tankı:</strong> Eğer su bastıktan hemen sonra basınç yükselip tekrar düşüyorsa tankın havası bitmiş olabilir.</li>
                                     </ul>
-                                    <p>Sorun devam ediyorsa profesyonel destek almalısınız.</p>
+                                    <p>Sorun devam ediyorsa <a href="/yedekparca/" class="inline-guide-link">genleşme tankı ve yedek parçaları</a> inceleyebilir veya <a href="/hata-kodlari/" class="inline-guide-link">hata kodları rehberine</a> göz atabilirsiniz.</p>
                                 </div> 
-                             <div class="blog-meta" style="margin-top: 10px; font-size: 12px; color: #888; display: flex; gap: 15px;">
-                                <span class="date"><i class="far fa-calendar-alt"></i> 10 Mart 2026</span>
+                             <div class="blog-meta">
+                                <span class="date"><i class="far fa-calendar-alt"></i> 11 Aralık 2026</span>
                                 <span class="read-time"><i class="far fa-clock"></i> 3 dk okuma</span>
-                                <a href="https://wa.me/?text=Selam!%0AGüneri Teknik'in blogunda harika bir rehber buldum, bir bak istersen:%0Ahttps://guneriteknik.com/blog/"
+                                <a href="https://wa.me/?text=Selam!%20G%C3%BCneri%20Teknik%27in%20blogunda%20harika%20bir%20rehber%20buldum%3A%20https%3A%2F%2Fguneriteknik.com%2Fblog%2F"
                                    class="bl-item-lnk"
                                    target="_blank"
-                                   rel="noopener">
+                                   rel="noopener noreferrer">
                                     <i class="fab fa-whatsapp"></i> Paylaş
                                 </a>
-                                <button class="read-more-btn" onclick="toggleDetails('details-1', this)">Detayları Gör ↓</button>
+                                <button type="button" class="read-more-btn" onclick="toggleDetails('details-1', this)">Detayları Gör ↓</button>
                             </div>
                         </div>
-</article>
-                    <article class="blog-card">
+                    </article>
+                    <article class="blog-card" data-category="rehber">
                         <div class="blog-img">
-                            <img src="../img/radiator.png" alt="Petek Isınma Sorunu">
+                            <img src="../img/radiator.png" alt="Petek Isınma Sorunu" loading="lazy" decoding="async">
                         </div>
                         <div class="blog-content">
                             <span class="category">Rehber</span>
@@ -105,24 +165,24 @@
                                         <li><strong>Reglaj Ayarı:</strong> Kombiye en yakın peteklerin vanalarını biraz kısıp, uzaktakileri tam açarak ısı dengesini sağlayın.</li>
                                         <li><strong>Filtre Temizliği:</strong> Kombi altındaki dönüş hattı filtresinin tıkanmış olma ihtimali yüksektir (Servis gerektirebilir).</li>
                                     </ul>
-                                    <p><strong>Önemli:</strong> Eğer peteğin üstü sıcak, altı buz gibi ise bu genellikle içerideki çamurlaşmanın habercisidir ve petek temizliği vaktiniz gelmiştir.</p>
+                                    <p><strong>Önemli:</strong> Eğer peteğin üstü sıcak, altı buz gibi ise içeride çamurlaşma vardır; <a href="/hizmetler/" class="inline-guide-link">makineli petek temizliği hizmetimizi</a> inceleyebilirsiniz.</p>
                                 </div>  
-                            <div class="blog-meta" style="margin-top: 10px; font-size: 12px; color: #888; display: flex; gap: 15px;">
-                                <span class="date"><i class="far fa-calendar-alt"></i> 10 Mart 2026</span>
+                            <div class="blog-meta">
+                                <span class="date"><i class="far fa-calendar-alt"></i> 11 Aralık 2026</span>
                                 <span class="read-time"><i class="far fa-clock"></i> 3 dk okuma</span>
-                                <a href="https://wa.me/?text=Selam!%0AGüneri Teknik'in blogunda harika bir rehber buldum, bir bak istersen:%0Ahttps://guneriteknik.com/blog/"
+                                <a href="https://wa.me/?text=Selam!%20G%C3%BCneri%20Teknik%27in%20blogunda%20harika%20bir%20rehber%20buldum%3A%20https%3A%2F%2Fguneriteknik.com%2Fblog%2F"
                                    class="bl-item-lnk"
                                    target="_blank"
-                                   rel="noopener">
+                                   rel="noopener noreferrer">
                                     <i class="fab fa-whatsapp"></i> Paylaş
                                 </a>
-                                <button class="read-more-btn" onclick="toggleDetails('details-2', this)">Detayları Gör ↓</button>
+                                <button type="button" class="read-more-btn" onclick="toggleDetails('details-2', this)">Detayları Gör ↓</button>
                             </div>
                         </div>
-</article>
-                    <article class="blog-card">
+                    </article>
+                    <article class="blog-card" data-category="tasarruf">
                         <div class="blog-img">
-                            <img src="../img/smart-home.jpg" alt="Doğalgaz Tasarrufu">
+                            <img src="../img/smart-home.jpg" alt="Doğalgaz Tasarrufu" loading="lazy" decoding="async">
                         </div>
                         <div class="blog-content">
                             <span class="category">Tasarruf</span>
@@ -131,7 +191,7 @@
                                 <div id="details-3" class="blog-details">
                                     <h4><i class="fas fa-leaf"></i> Tasarruf ve Verim Rehberi:</h4>
                                     <ul>
-                                        <li><strong>Oda Termostatı Kullanın:</strong> Kombinin gereksiz çalışmasını önleyerek faturanızda %15-20 oranında doğrudan tasarruf sağlar.</li>
+                                        <li><strong>Oda Termostatı Kullanın:</strong> Kombinin gereksiz çalışmasını önleyerek faturanızda %15-20 oranında doğrudan tasarruf sağlar. (<a href="/urunler/#oda-termostati" class="inline-guide-link">Oda Termostatı Modelleri</a>)</li>
                                         <li><strong>Petek Temizliği:</strong> İç yüzeyi kireçlenmiş petekler ısıyı iletmez. Her 2 yılda bir profesyonel temizlik yaptırın.</li>
                                         <li><strong>Vana Ayarı:</strong> Kullanmadığınız odaların kapısını kapalı tutun ve petek vanalarını tamamen kapatmak yerine en düşük seviyeye getirin.</li>
                                         <li><strong>Gece Modu:</strong> Kombiyi gece tamamen kapatmak evi soğutur; bunun yerine dereceyi 1-2 birim düşürmek daha az yakıt harcatır.</li>
@@ -139,26 +199,156 @@
                                     </ul>
                                     <p><strong>Uzman Notu:</strong> Düzenli kombi bakımı, cihazın en az yakıtla en yüksek ısıyı vermesini sağlar.</p>
                                 </div> 
-                            <div class="blog-meta" style="margin-top: 10px; font-size: 12px; color: #888; display: flex; gap: 15px;">
-                                <span class="date"><i class="far fa-calendar-alt"></i> 10 Mart 2026</span>
+                            <div class="blog-meta">
+                                <span class="date"><i class="far fa-calendar-alt"></i> 11 Aralık 2026</span>
                                 <span class="read-time"><i class="far fa-clock"></i> 3 dk okuma</span>
-                                <a href="https://wa.me/?text=Selam!%0AGüneri Teknik'in blogunda harika bir rehber buldum, bir bak istersen:%0Ahttps://guneriteknik.com/blog/"
+                                <a href="https://wa.me/?text=Selam!%20G%C3%BCneri%20Teknik%27in%20blogunda%20harika%20bir%20rehber%20buldum%3A%20https%3A%2F%2Fguneriteknik.com%2Fblog%2F"
                                    class="bl-item-lnk"
                                    target="_blank"
-                                   rel="noopener">
+                                   rel="noopener noreferrer">
                                     <i class="fab fa-whatsapp"></i> Paylaş
                                 </a>
-                                <button class="read-more-btn" onclick="toggleDetails('details-3', this)">Tasarruf İpuçlarını Gör ↓ </button>
+                                <button type="button" class="read-more-btn" onclick="toggleDetails('details-3', this)">Tasarruf İpuçlarını Gör ↓</button>
                             </div>
                         </div>
-</article>
+                    </article>
+                    <article class="blog-card" data-category="bakim">
+                        <div class="blog-img">
+                            <img src="../img/kombi-bakim.webp" alt="Kışa Girerken Kombi Bakımı" loading="lazy" decoding="async">
+                        </div>
+                        <div class="blog-content">
+                            <span class="category">Bakım</span>
+                            <h3>Kışa Girerken Kombi Bakımı Neden Şarttır?</h3>
+                            <p>Soğuklar başlamadan yapılan yıllık bakım, ani arızaları önler ve kombinizin ömrünü uzatır...</p>
+                            <div id="details-4" class="blog-details">
+                                <hr>
+                                <h4><i class="fas fa-clipboard-check"></i> Yetkili Servis Bakımında Neler Yapılır?</h4>
+                                <ul>
+                                    <li><strong>Brülör ve Yanma Odası Temizliği:</strong> Kurum ve toz temizlenerek alev verimi artırılır.</li>
+                                    <li><strong>Genleşme Tankı Basıncı:</strong> Tank havası ölçülür ve eksikse 1.0 bar seviyesine tamamlanır.</li>
+                                    <li><strong>Fan ve Eşanjör Kontrolü:</strong> Baca çekişi ve eşanjör kanalları kontrol edilerek tıkanmalar önlenir.</li>
+                                    <li><strong>Filtre ve Gaz Ayarı:</strong> Dönüş filtresi temizlenir, gaz valfi güvenlik testleri yapılır.</li>
+                                </ul>
+                                <p>Detaylı bilgi için <a href="/hizmetler/" class="inline-guide-link">kombi bakım hizmetimizi</a> inceleyebilir veya randevu alabilirsiniz.</p>
+                            </div>
+                            <div class="blog-meta">
+                                <span class="date"><i class="far fa-calendar-alt"></i> 11 Aralık 2026</span>
+                                <span class="read-time"><i class="far fa-clock"></i> 3 dk okuma</span>
+                                <a href="https://wa.me/?text=K%C4%B1%C5%9Fa%20girerken%20kombi%20bak%C4%B1m%C4%B1%20rehberi%3A%20https%3A%2F%2Fguneriteknik.com%2Fblog%2F"
+                                   class="bl-item-lnk"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <i class="fab fa-whatsapp"></i> Paylaş
+                                </a>
+                                <button type="button" class="read-more-btn" onclick="toggleDetails('details-4', this)">Detayları Gör ↓</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="blog-card" data-category="rehber">
+                        <div class="blog-img">
+                            <img src="../img/lina-ic.png" alt="Sıcak Su Var Petekler Isınmıyor" loading="lazy" decoding="async">
+                        </div>
+                        <div class="blog-content">
+                            <span class="category">Rehber</span>
+                            <h3>Sıcak Su Var Ama Petekler Isınmıyor — 4 Sebep</h3>
+                            <p>Musluktan sıcak su akıyor fakat radyatörler soğuk kalıyorsa en sık karşılaşılan 4 teknik neden...</p>
+                            <div id="details-5" class="blog-details">
+                                <hr>
+                                <h4><i class="fas fa-wrench"></i> Olası Arıza Noktaları:</h4>
+                                <ul>
+                                    <li><strong>Yaz / Kış Modu:</strong> Kombinin sadece musluk (yaz) konumunda kalmadığından emin olun.</li>
+                                    <li><strong>Üç Yollu Vana Motoru:</strong> Sıcak suyu peteklere yönlendiren step motor veya iç takım sıkışmış olabilir.</li>
+                                    <li><strong>Dönüş Filtresi Tıkanıklığı:</strong> Tesisattan gelen pislikler filtreyi tıkayınca su devirdaim yapamaz.</li>
+                                    <li><strong>Sirkülasyon Pompası / NTC:</strong> Pompa sıkışmış veya kalorifer sensörü yanlış değer okuyor olabilir.</li>
+                                </ul>
+                                <p>Gerekli parçalar için <a href="/yedekparca/" class="inline-guide-link">orijinal yedek parça kataloğumuza</a> veya <a href="/hata-kodlari/" class="inline-guide-link">hata kodlarına</a> bakabilirsiniz.</p>
+                            </div>
+                            <div class="blog-meta">
+                                <span class="date"><i class="far fa-calendar-alt"></i> 11 Aralık 2026</span>
+                                <span class="read-time"><i class="far fa-clock"></i> 4 dk okuma</span>
+                                <a href="https://wa.me/?text=S%C4%B1cak%20su%20var%20ama%20petekler%20%C4%B1s%C4%B1nm%C4%B1yor%20rehberi%3A%20https%3A%2F%2Fguneriteknik.com%2Fblog%2F"
+                                   class="bl-item-lnk"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <i class="fab fa-whatsapp"></i> Paylaş
+                                </a>
+                                <button type="button" class="read-more-btn" onclick="toggleDetails('details-5', this)">Detayları Gör ↓</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="blog-card" data-category="tasarruf">
+                        <div class="blog-img">
+                            <img src="../img/tasarruf.jpg" alt="Oda Termostatı Seçimi ve Tasarruf" loading="lazy" decoding="async">
+                        </div>
+                        <div class="blog-content">
+                            <span class="category">Tasarruf</span>
+                            <h3>Oda Termostatı Seçimi: Kablolu mu Kablosuz mu?</h3>
+                            <p>Evinizin ısısını sabitleyerek doğalgaz faturasını düşüren oda termostatlarında doğru seçim rehberi...</p>
+                            <div id="details-6" class="blog-details">
+                                <hr>
+                                <h4><i class="fas fa-temperature-high"></i> Hangisini Tercih Etmelisiniz?</h4>
+                                <ul>
+                                    <li><strong>Kablosuz (RF) Termostat:</strong> Duvar kırmadan, kablolama yapmadan istediğiniz odaya taşıyabilirsiniz.</li>
+                                    <li><strong>Hassasiyet (0.1°C):</strong> Oda sıcaklığı sabit kaldığı için kombi gereksiz dur-kalk yapmaz.</li>
+                                    <li><strong>Modülasyonlu / Wi-Fi:</strong> Akıllı modellerle eve gelmeden telefonunuzdan ısıyı ayarlayabilirsiniz.</li>
+                                </ul>
+                                <p>Uyumlu modeller için <a href="/urunler/#oda-termostati" class="inline-guide-link">oda termostatı ürünlerimizi</a> inceleyebilirsiniz.</p>
+                            </div>
+                            <div class="blog-meta">
+                                <span class="date"><i class="far fa-calendar-alt"></i> 11 Aralık 2026</span>
+                                <span class="read-time"><i class="far fa-clock"></i> 3 dk okuma</span>
+                                <a href="https://wa.me/?text=Oda%20termostat%C4%B1%20se%C3%A7im%20rehberi%3A%20https%3A%2F%2Fguneriteknik.com%2Fblog%2F"
+                                   class="bl-item-lnk"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <i class="fab fa-whatsapp"></i> Paylaş
+                                </a>
+                                <button type="button" class="read-more-btn" onclick="toggleDetails('details-6', this)">Detayları Gör ↓</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="blog-card" data-category="rehber">
+                        <div class="blog-img">
+                            <img src="../img/marka/Maktek_stoker.webp" alt="Katı Yakıtlı ve Peletli Kazan Bakımı" loading="lazy" decoding="async">
+                        </div>
+                        <div class="blog-content">
+                            <span class="category">Rehber</span>
+                            <h3>Katı Yakıtlı Kazanlarda Verimli Yanma İpuçları</h3>
+                            <p>Stokerli kömür ve pelet kazanlarında yakıt tüketimini azaltıp verimi artırmanın temel kuralları...</p>
+                            <div id="details-7" class="blog-details">
+                                <hr>
+                                <h4><i class="fas fa-fire"></i> Kazan Dairesi Kontrol Listesi:</h4>
+                                <ul>
+                                    <li><strong>Doğru Yakıt Kalibresi:</strong> Stoker helezonunu zorlamayacak, nemsiz ve uygun çapta yakıt kullanın.</li>
+                                    <li><strong>Duman Borusu Temizliği:</strong> Kurum birikimi ısı transferini düşürür; haftalık fırça temizliği yapın.</li>
+                                    <li><strong>Fan ve Baca Çekişi:</strong> Hava klapesi ayarı yanma verimini doğrudan belirler.</li>
+                                </ul>
+                                <p>Kazan arıza kodları için <a href="/hata-kodlari/maktek/" class="inline-guide-link">Maktek kazan hata kodlarına</a> veya <a href="/hizmetler/#kazan-bakim" class="inline-guide-link">kazan bakım hizmetimize</a> göz atabilirsiniz.</p>
+                            </div>
+                            <div class="blog-meta">
+                                <span class="date"><i class="far fa-calendar-alt"></i> 11 Aralık 2026</span>
+                                <span class="read-time"><i class="far fa-clock"></i> 4 dk okuma</span>
+                                <a href="https://wa.me/?text=Kat%C4%B1%20yak%C4%B1tl%C4%B1%20kazanlarda%20verimli%20yanma%20rehberi%3A%20https%3A%2F%2Fguneriteknik.com%2Fblog%2F"
+                                   class="bl-item-lnk"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <i class="fab fa-whatsapp"></i> Paylaş
+                                </a>
+                                <button type="button" class="read-more-btn" onclick="toggleDetails('details-7', this)">Detayları Gör ↓</button>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </div>
             <div class="blog-cta">
                 <div class="container">
                     <h4>Sorununuz hala devam mı ediyor?</h4>
-                    <p>Hemen teknik ekibimizle iletişime geçin, aynı gün destek alın.</p>
-                    <a href="tel:+905376183344" class="btn-call-small"><i class="fas fa-phone"></i> Şimdi Ara</a>
+                    <p>Hemen teknik ekibimizle iletişime geçin, Menemen, Aliağa ve Foça'da aynı gün destek alın.</p>
+                    <div class="blog-cta-actions">
+                        <a href="tel:+905376183344" class="btn btn-call"><i class="fas fa-phone-alt"></i> Şimdi Ara</a>
+                        <a href="https://wa.me/905376183344" target="_blank" rel="noopener noreferrer" class="btn btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp Destek</a>
+                        <a href="/hata-kodlari/" class="btn btn-outline-light"><i class="fas fa-exclamation-triangle"></i> Hata Kodları</a>
+                    </div>
                 </div>
             </div>
         </section>
